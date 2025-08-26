@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELETROCONNECT</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<style>
+    body {
+        text-align: center;
+    }
+</style>
+
+<body class="escuro">
+    <h1>Bem vindo!</h1>
+    <button onclick="diaDaSemana()" style="padding: 8px; font-size: 14px;">Hoje é?</button>
+    <p id="data"></p>
+    <p>Aqui você enconta todas as soluções na área da elétrica</p>
+    <button onclick="trocarModo()">Modo Claro / Escuro</button>
+    <br> <br>
+    <button onclick="chamar()">Ver serviços</button>
+    <br>
+    <p id="teste"></p><br>
+    <input id="cor" style="padding: 12px; font-size: 20px;" type="text" placeholder="Digite uma cor">
+    <button onclick="verificaCor()" style="padding: 14px; font-size: 20px;">Verificar</button>
+    <br><br>
+    <select id="ano">
+        <option selected disabled>Ano de nascimento</option>
+    </select>
+    <br><br>
+    <select id="mes">
+        <option selected disabled>Selecione o mês</option>
+    </select>
+    <select id="Mes">
+        <option selected disabled>Selecione o mês</option>
+        <option>Janeiro</option>
+        <option>Fevereiro</option>
+        <option>Março</option>
+        <option>Abril</option>
+        <option>Maio</option>
+        <option>Junho</option>
+        <option>Julho</option>
+        <option>Agosto</option>
+        <option>Setembro</option>
+        <option>Outubro</option>
+        <option>Novembro</option>
+        <option>Dezembro</option>
+    </select>
+    <p id="t"></p>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>

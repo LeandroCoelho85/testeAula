@@ -1,0 +1,20 @@
+body {
+    background: white;
+    color: black;
+}
+
+body.escuro {
+    background: black;
+    color: white;
+}
+
+
+button {
+    background: rgb(184, 184, 9);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
